@@ -1,0 +1,219 @@
+/* Reset and Base Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #1e1e24; /* Dark modern brick/charcoal background */
+    color: #fff;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #ffeb3b;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #aaa;
+}
+
+/* Note Input Form */
+.note-form {
+    background: #2a2a35;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    margin-bottom: 4px;
+    max-width: 500px;
+    margin: 0 auto 40px auto;
+}
+
+textarea {
+    width: 100%;
+    height: 100px;
+    background: #3a3a4a;
+    border: 1px solid #4a4a5a;
+    border-radius: 6px;
+    color: #fff;
+    padding: 10px;
+    font-size: 1rem;
+    resize: none;
+    outline: none;
+}
+
+textarea::placeholder {
+    color: #888;
+}
+
+.form-controls {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+select, button {
+    padding: 10px 15px;
+    border-radius: 6px;
+    border: none;
+    font-size: 0.9rem;
+    cursor: pointer;
+    outline: none;
+}
+
+select {
+    background: #3a3a4a;
+    color: #fff;
+    border: 1px solid #4a4a5a;
+}
+
+button {
+    background: #ffeb3b;
+    color: #1e1e24;
+    font-weight: bold;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background: #f4d014;
+}
+
+/* The Freedom Wall Grid */
+.wall {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+/* Individual Sticky Notes */
+.sticky-note {
+    background: #fffa82;
+    color: #222;
+    padding: 20px;
+    min-height: 200px;
+    border-radius: 4px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.4);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    transform: rotate(-1deg);
+    transition: transform 0.2s ease;
+}
+
+/* Give notes alternating slight tilts for realism */
+.sticky-note:nth-child(even) {
+    transform: rotate(1.5deg);
+}
+
+.sticky-note:nth-child(3n) {
+    transform: rotate(-2.5deg);
+}
+
+.sticky-note:hover {
+    transform: scale(1.05) rotate(0deg);
+    z-index: 10;
+}
+
+.note-text {
+    font-size: 1.1rem;
+    word-wrap: break-word;
+    font-family: 'Courier New', Courier, monospace; /* Artistic graffiti/typewriter vibe */
+    font-weight: bold;
+}
+
+.note-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    font-size: 0.75rem;
+    color: #555;
+}
+
+.delete-btn {
+    background: transparent;
+    border: none;
+    color: #cc0000;
+    cursor: pointer;
+    font-size: 1rem;
+    padding: 2px 5px;
+}
+
+.delete-btn:hover {
+    color: #ff0000;
+}
+
+/* Custom Profile Section Styling */
+.profile-section {
+    background: #2a2a35;
+    padding: 15px;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: 0 auto 20px auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px dashed #4a4a5a;
+}
+
+.profile-section label {
+    font-weight: bold;
+    color: #ffeb3b;
+    font-size: 0.9rem;
+}
+
+#usernameInput {
+    flex: 1;
+    background: #3a3a4a;
+    border: 1px solid #4a4a5a;
+    border-radius: 6px;
+    padding: 8px 12px;
+    color: #fff;
+    outline: none;
+}
+
+/* Anonymity Checkbox Container */
+.anon-toggle-container {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: #bbb;
+}
+
+.switch-label {
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    user-select: none;
+}
+
+.switch-label input {
+    cursor: pointer;
+    accent-color: #ffeb3b; /* Styles the checkbox color */
+}
+
+/* Updated Note Card Author Tag Styling */
+.author-tag {
+    font-style: italic;
+    font-weight: bold;
+    color: #333;
+}
+

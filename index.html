@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Freedom Wall</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>FREEDOM WALL NI DOMSKI</h1>
+            <p>Sabihin mo ang iyong isip. Ibahagi ang iyong mga saloobin sa mundo.</p>
+        </header>
+
+        <!-- User Profile Setup Box -->
+        <div class="profile-section">
+            <label for="usernameInput">Your Display Name: </label>
+            <input type="text" id="usernameInput" placeholder="Enter a custom nickname..." maxlength="20">
+        </div>
+
+        <!-- Input Box for New Notes -->
+        <div class="note-form">
+            <textarea id="noteInput" placeholder="Type something free... (Max 150 characters)" maxlength="150"></textarea>
+            
+            <!-- Anonymity Toggle -->
+            <div class="anon-toggle-container">
+                <label class="switch-label">
+                    <input type="checkbox" id="anonToggle" checked> 
+                    Post anonymously
+                </label>
+            </div>
+
+            <div class="form-controls">
+                <select id="colorPalette">
+                    <option value="#fffa82">🟡 Classic Yellow</option>
+                    <option value="#ff9494">🔴 Soft Red</option>
+                    <option value="#b2f9b2">🟢 Mint Green</option>
+                    <option value="#a3e5ff">🔵 Sky Blue</option>
+                    <option value="#e8b4f8">🟣 Lavender</option>
+                </select>
+                <button id="postBtn">Post to Wall</button>
+            </div>
+        </div>
+
+        <!-- The Canvas Wall where notes appear -->
+        <main class="wall" id="freedomWall">
+            <!-- Notes will be injected here dynamically by JavaScript -->
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+    <div class="active-members-panel">
+        <h3>🟢 Active Members (<span id="memberCount">1</span>)</h3>
+        <ul id="membersList">
+            </ul>
+    </div>
+</div>
